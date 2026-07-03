@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper 2 MC - Mathematics | HK WanZaap Station</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght=400;500;600;700&family=Noto+Sans+TC:wght=400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body { 
+      font-family: 'Inter', 'Noto Sans TC', sans-serif; 
+      letter-spacing: -0.01em;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+
+  <div class="bg-slate-50 border-b border-slate-200 text-center py-2 px-4 text-xs font-medium text-slate-600">
+    2027 HKDSE 備考專區：核心科目及選修科資源已同步更新。
+  </div>
+
+  <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-7 h-7 bg-slate-900 text-white rounded flex items-center justify-center font-bold text-xs">
+          WZ
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-base font-bold tracking-tight text-slate-950">HK WanZaap Station</span>
+          <span class="hidden sm:inline text-xs text-slate-400 font-medium border-l border-slate-200 pl-2">香港學生溫習資源</span>
+        </div>
+      </a>
+      
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-500">
+        <a href="index.html" class="hover:text-slate-950 py-1 transition">主頁</a>
+        <a href="resources.html" class="text-slate-950 font-semibold border-b-2 border-slate-950 py-1">溫習資源</a>
+        <a href="timetable.html" class="hover:text-slate-950 py-1 transition">考試時間表</a>
+        <a href="countdown.html" class="hover:text-slate-950 py-1 transition">DSE 倒數</a>
+      </div>
+
+      <button id="nav-toggle" class="md:hidden p-1.5 rounded text-slate-600 border border-slate-200" aria-label="Toggle Navigation">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <div id="nav-links" class="hidden border-t border-slate-200 bg-slate-50 px-4 py-2 flex-col gap-1 md:hidden text-xs font-medium">
+      <a href="index.html" class="px-3 py-2 text-slate-600 hover:text-slate-950">主頁</a>
+      <a href="resources.html" class="px-3 py-2 text-slate-950 bg-slate-200/50 rounded">溫習資源</a>
+      <a href="timetable.html" class="px-3 py-2 text-slate-600 hover:text-slate-950">考試時間表</a>
+      <a href="countdown.html" class="px-3 py-2 text-slate-600 hover:text-slate-950">DSE 倒數</a>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-8 py-12">
+    
+    <div class="space-y-3 border-b border-slate-200 pb-6 mb-10">
+      <div class="flex items-center gap-2 text-xs font-medium text-slate-400">
+        <a href="index.html" class="hover:text-slate-600 transition">主頁</a>
+        <span>/</span>
+        <a href="resources.html" class="hover:text-slate-600 transition">溫習資源</a>
+        <span>/</span>
+        <a href="maths.html" class="hover:text-slate-600 transition">數學科 (必修)</a>
+        <span>/</span>
+        <span class="text-slate-600">Paper 2 MC 歷屆考點</span>
+      </div>
+      
+      <div class="border-l-2 border-slate-900 pl-4 py-0.5">
+        <h2 class="text-xl font-bold tracking-tight text-slate-950">Paper 2: Multiple Choice</h2>
+        <p class="text-xs text-slate-400">最新 3 年數學必修部分卷二 MC 高頻核心考點與題型分佈</p>
+      </div>
+    </div>
+
+    <div class="space-y-8">
+
+      <div class="border border-slate-200 bg-white rounded-xl p-6 hover:border-slate-300 transition space-y-4">
+        <div class="border-b border-slate-100 pb-3 flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="px-1.5 py-0.5 bg-slate-950 text-white rounded text-[10px] font-bold">2025</span>
+            <h3 class="text-xs font-bold text-slate-950">HKDSE 數學卷二 MC 考點分佈</h3>
+          </div>
+          <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Latest Paper</span>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-700 leading-relaxed">
+          <div class="space-y-2">
+            <h4 class="font-bold text-slate-950 text-[11px] uppercase tracking-wide text-slate-500">Section A (甲部 — 30 題核心基礎)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>多項式與因式分解：</strong> 代數恆等式化簡及繁複二次方程根的判別式範圍。</li>
+              <li><strong>百分率動態應用：</strong> 涉及多重折扣、成本與標價計算，考驗逆向推算利潤百分比。</li>
+              <li><strong>常規圖像題：</strong> 聯立線性不等式系統的陰影區域邊界頂點極值判定。</li>
+              <li><strong>初等幾何求角：</strong> 圓周角定理、切線性質與四點共圓的錯綜幾何圖形推導。</li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-rose-600 text-[11px] uppercase tracking-wide text-slate-500">Section B (乙部 — 15 題進階難題)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>對數線性圖像變換：</strong> $\log y$ against $x$ 圖像的斜率與截距正負號關係判定。</li>
+              <li><strong>三維空間幾何 (3D)：</strong> 角錐體或折紙模型中的線與平面交角、兩平面間的夾角計算。</li>
+              <li><strong>排列與組合 (P&C)：</strong> 具特殊限制條件的分組與排隊問題（例如指定元素必須相鄰或分開）。</li>
+              <li><strong>統計學數據離散轉變：</strong> 當數據集加入或移除極端值時，標準差與方差的動態定性分析。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="border border-slate-200 bg-white rounded-xl p-6 hover:border-slate-300 transition space-y-4">
+        <div class="border-b border-slate-100 pb-3 flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="px-1.5 py-0.5 bg-slate-900 text-white rounded text-[10px] font-bold">2024</span>
+            <h3 class="text-xs font-bold text-slate-950">HKDSE 數學卷二 MC 考點分佈</h3>
+          </div>
+          <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Past Paper</span>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-700 leading-relaxed">
+          <div class="space-y-2">
+            <h4 class="font-bold text-slate-950 text-[11px] uppercase tracking-wide text-slate-500">Section A (甲部 — 30 題核心基礎)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>主項變換：</strong> 公式主項變換（Change of Subject）中包含分數與根號的繁複化簡。</li>
+              <li><strong>數列混合運算：</strong> 等差數列（A.S.）與等比數列（G.S.）前幾項常數關係的聯立求解。</li>
+              <li><strong>坐標幾何直線：</strong> 已知直線方程，判斷斜率、x 截距及 y 截距的大於/小於零關係。</li>
+              <li><strong>估算與誤差：</strong> 累積誤差上限、下限以及有效數字的精確捨入陷阱判定。</li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-rose-600 text-[11px] uppercase tracking-wide text-slate-500">Section B (乙部 — 15 題進階難題)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>複數高次方運算：</strong> 虛數單位 $i$ 的高次方循環規律與共軛複數化簡。</li>
+              <li><strong>圓的方程性質：</strong> 直線方程與圓的方程相切或相交時，判別式聯立求未知數常數範圍。</li>
+              <li><strong>條件機率與期望值：</strong> 摸球或抽籤問題中，結合不放回抽樣與金錢期望值的綜合運算。</li>
+              <li><strong>三角形四心位置：</strong> 外心、垂心、內心及重心在坐標平面上的幾何軌跡與對稱性。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="border border-slate-200 bg-white rounded-xl p-6 hover:border-slate-300 transition space-y-4">
+        <div class="border-b border-slate-100 pb-3 flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="px-1.5 py-0.5 bg-slate-900 text-white rounded text-[10px] font-bold">2023</span>
+            <h3 class="text-xs font-bold text-slate-950">HKDSE 數學卷二 MC 考點分佈</h3>
+          </div>
+          <span class="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Past Paper</span>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-700 leading-relaxed">
+          <div class="space-y-2">
+            <h4 class="font-bold text-slate-950 text-[11px] uppercase tracking-wide text-slate-500">Section A (甲部 — 30 題核心基礎)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>變分比例計算：</strong> 部分變分與聯乘變分中，自變量增減百分比導致應變量變化的速算。</li>
+              <li><strong>坐標變換與旋轉：</strong> 點坐標繞原點順/逆時針旋轉 90°/180° 或經直線反射後的全新坐標。</li>
+              <li><strong>三角函數極值圖像：</strong> 形如 $y = a \sin(bx) + c$ 的最大值、最小值、週期與波峰移位判定。</li>
+              <li><strong>求積法面積體積：</strong> 扇形錐體、柱體截面面積與相似圖形體積比的公式靈活變形。</li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-rose-600 text-[11px] uppercase tracking-wide text-slate-500">Section B (乙部 — 15 題進階難題)</h4>
+            <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-600">
+              <li><strong>無限項之和與不等式：</strong> 等比數列無限項之和（Sum to Infinity）公式與二次不等式的交叉考核。</li>
+              <li><strong>進階平面三角學：</strong> 運用正弦定律（Sine Law）或餘弦定律（Cosine Law）求解不規則多邊形長度。</li>
+              <li><strong>阿波羅尼斯圓軌跡：</strong> 滿足動點到兩定點距離呈固定比例的軌跡（Locus）方程推導。</li>
+              <li><strong>統計學統計圖表：</strong> 箱形圖（Boxplot）與累積頻數曲線的四分位距（IQR）讀數比對。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mt-16 bg-slate-50 border border-slate-200/60 rounded-xl p-5 text-center text-xs text-slate-400 leading-relaxed">
+      <p>以上內容僅為 2023–2025 年 HKDSE 數學必修科卷二（MC）之高頻考點與結構拆解分析，僅供自主學習參考。</p>
+      <p class="mt-1.5">本站絕不提供或儲存任何由香港考試及評核局（HKEAA）擁有版權之官方歷屆試題。請尊重知識產權，前往官網或指定書局購買正版試卷。</p>
+    </div>
+
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 mt-16 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 text-slate-400 text-[11px] leading-relaxed">
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
+        <div>
+          <p class="font-medium text-slate-600">© 2026 HK WanZaap Station — 專為香港學生而設的自主學習筆記平台</p>
+          <p class="mt-0.5">聲明：本站資源僅供個人溫習與學術交流用途。歷屆試題與官方答案請直接向香港考評局購買。</p>
+        </div>
+        <div class="flex gap-4">
+          <a href="https://www.hkeaa.edu.hk/" target="_blank" class="hover:text-slate-600 underline">HKEAA 考評局</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 行動端導航欄 Toggle 邏輯
+    (function(){
+      const btn = document.getElementById('nav-toggle');
+      const links = document.getElementById('nav-links');
+      if(!btn || !links) return;
+      btn.addEventListener('click', ()=>{
+        const hidden = links.classList.contains('hidden');
+        if(hidden){
+          links.classList.remove('hidden');
+          links.classList.add('flex');
+        } else {
+          links.classList.remove('flex');
+          links.classList.add('hidden');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
